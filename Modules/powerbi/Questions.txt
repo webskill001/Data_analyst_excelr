@@ -1,0 +1,9 @@
+DAX: data analysis 
+arun.math@excelr.com
+top 5 product which will show Friday amount
+
+
+Highlight3 = 
+VAR ChocoAMT = CALCULATE([Total amount],sales[Highlight1]="Yes")
+RETURN
+IF(ChocoAMT > 2000000,"Green",BLANK())
